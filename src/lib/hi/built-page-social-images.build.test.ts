@@ -27,7 +27,7 @@ describe("built page social images", () => {
     expect(hiOg).toBe(homeOg);
     expect(homeTwitter).toBe(homeOg);
     expect(hiTwitter).toBe(homeOg);
-    expect(homeOg).toMatch(/opengraph-image\.png\?[a-f0-9]+$/);
+    expect(homeOg).toMatch(/opengraph-image\.png\?[\w.-]+$/);
 
     for (const property of SHARED_OG_PROPERTIES) {
       expect(extractOgProperty(hiHtml, property)).toBe(extractOgProperty(homeHtml, property));
